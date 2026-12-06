@@ -11,8 +11,8 @@ Each note is written in my own words after studying and testing myself. Each one
 | 2 | Data Link | Done |
 | 3 | Network | Done |
 | 4 | Transport | Done |
-| 5–6 | Session and Presentation | Planned |
-| 7 | Application | Planned |
+| 5–6 | Session and Presentation | Done |
+| 7 | Application | Done |
 
 ## Hands-on labs
 | Lab | Layer | Attack | Detection |
